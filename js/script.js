@@ -32,3 +32,41 @@ function setCountdownValue(id, value) {
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
+
+/*======================
+ Lightbox Gallery
+======================*/
+
+function openLightbox(element) {
+    const img = element.querySelector('.gallery-img');
+    const figcaption = element.querySelector('figcaption');
+    const lightbox = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    
+    if (img) {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = figcaption ? figcaption.textContent : '';
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function closeLightbox(event) {
+    const lightbox = document.getElementById('lightboxModal');
+    // Close only if clicking on the background, not the image
+    if (event.target === lightbox || event.target.classList.contains('lightbox-close')) {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+}
+
+// Close lightbox when pressing Escape key
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        const lightbox = document.getElementById('lightboxModal');
+        lightbox.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+});
