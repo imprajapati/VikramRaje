@@ -14,7 +14,7 @@
     <link rel="shortcut icon" href="images/logo3.png" type="image/x-icon" sizes="32x32" type="image/png">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-    <script src="https://kit.fontawesome.com/your-kit.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -22,31 +22,36 @@
 
     <nav class="navbar">
 
-        <div class="logo">
-            <img src="images/logo.png" sizes="300x300" alt="">
-            <h2>Vikram Raje</h2>
-        </div>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Vikram Raje logo">
+            <div>
+                <span class="logo-title">Vikram Raje</span>
+                <small>Ganesh Utsav</small>
+            </div>
+        </a>
 
         <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Events</a></li>
-            <li><a href="#">Gallery</a></li>
-            <li><a href="#">Aarti</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#countdown">Aarti</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
 
     </nav>
 
 </header>
 
-<section class="hero">
+<section id="hero" class="hero">
 
     <div class="overlay"></div>
 
     <div class="hero-content">
 
         <h3>|| ॐ गं गणपतये नमः ||</h3>
+
+        <h3>|| ॐ विक्रम राजे नमो नमः ||</h3>
 
         <h1>VIKRAM RAJE</h1>
 
@@ -83,7 +88,7 @@
 
 </section> -->
 
-<section class="about-content">
+<section id="about" class="about-content">
     <h2>About Vikram Nagar Cha Raje</h2>
 
     <p>
@@ -112,7 +117,7 @@
     </blockquote>
 </section>
 
-<section class="countdown">
+<section id="countdown" class="countdown">
 
     <h2>Ganpati Agman Countdown</h2>
 
@@ -142,7 +147,7 @@
 
 </section>
 
-<section class="events">
+<section id="events" class="events">
 
     <h2>Festival Events</h2>
 
@@ -150,12 +155,12 @@
 
         <div class="card">
             <h3>Ganesh Agman</h3>
-            <p>Grand welcome ceremony with Dhol Tasha.</p>
+            <p>Grand Welcome Ceremony with Live DJ – Let the Celebration Begin!</p>
         </div>
 
         <div class="card">
-            <h3>Daily Aarti</h3>
-            <p>Morning & Evening Maha Aarti.</p>
+            <h3>Daily Aarti Timings</h3>
+            <p>Morning: 8:00 AM | Evening: 8:00 PM</p>
         </div>
 
         <div class="card">
@@ -167,45 +172,52 @@
 
 </section>
 
-<section class="gallery">
+<section id="gallery" class="gallery">
 
     <h2>Gallery</h2>
 
     <div class="gallery-grid">
 
-        <figure class="gallery-item">
-            <img src="images/Bappa2025.jpeg" alt="Bappa 2025">
+        <figure class="gallery-item" onclick="openLightbox(this)">
+            <img src="images/Bappa2025.jpeg" alt="Bappa 2025" class="gallery-img">
             <figcaption>2025</figcaption>
         </figure>
 
-        <figure class="gallery-item">
-            <img src="images/Bappa2024.jpeg" alt="Bappa 2024">
+        <figure class="gallery-item" onclick="openLightbox(this)">
+            <img src="images/Bappa2024.jpeg" alt="Bappa 2024" class="gallery-img">
             <figcaption>2024</figcaption>
         </figure>
 
-        <figure class="gallery-item">
-            <img src="images/Bappa2023.jpeg" alt="Bappa 2023">
+        <figure class="gallery-item" onclick="openLightbox(this)">
+            <img src="images/Bappa2023.jpeg" alt="Bappa 2023" class="gallery-img">
             <figcaption>2023</figcaption>
         </figure>
 
-        <figure class="gallery-item">
-            <img src="images/Bappa2022.jpeg" alt="Bappa 2022">
+        <figure class="gallery-item" onclick="openLightbox(this)">
+            <img src="images/Bappa2022.jpeg" alt="Bappa 2022" class="gallery-img">
             <figcaption>2022</figcaption>
         </figure>
 
     </div>
 
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox" onclick="closeLightbox(event)">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery Image">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
 </section>
 
-<section class="contact">
+<section id="contact" class="contact">
 
     <h2>Contact Us</h2>
 
     <p>
-        📍 Vikram Nagar, Surat, Gujarat<br>
-        📞 <a href="tel:+919106934787">+91 91069 34787</a><br>
-        📧 <a href="mailto:info.vikramraje@gmail.com">info.vikramraje@gmail.com</a><br>
-        📷 Instagram:
+        <i class="fas fa-map-marker-alt"></i> Vikram Nagar, Surat, Gujarat<br>
+        <i class="fas fa-phone"></i> <a href="tel:+919106934787">+91 91069 34787</a><br>
+        <i class="fas fa-envelope"></i> <a href="mailto:info.vikramraje@gmail.com">info.vikramraje@gmail.com</a><br>
+        <i class="fab fa-instagram"></i> Instagram:
         <a href="https://www.instagram.com/vikram__raje?igsh=MW13cHdkYzJobXpndA==" target="_blank">
             @Vikram__Raje
         </a>
